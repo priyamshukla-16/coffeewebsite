@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Menu — Coffee Website</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: white;
+      color: #fff;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      position: sticky;
+      top: 0;
+      background-color: #4b1c1b;
+      z-index: 75;
+    }
+
+    .underline {
+      width: 80px;
+      height: 4px;
+      background-color: #f1b24a;
+      margin: 0 auto 40px;
+      border-radius: 3px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .logo img {
+      width: 83px;
+      height: 80px;
+    }
+
+    .logo span {
+      font-size: 1.5rem;
+      color: #fff;
+      font-weight: 700;
+    }
+
+    nav {
+      position: absolute;
+      top: 60px;
+      right: 80px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 30px;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: color 0.3s;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: #ffb84c;
+    }
+
+    main {
+      padding: 60px 100px;
+      text-align: center;
+    }
+
+    .page-title {
+      font-size: 2.5rem;
+      color: #ffb84c;
+      margin-bottom: 10px;
+    }
+
+    .lead {
+      color: #f0e6e2;
+      margin-bottom: 40px;
+      font-size: 1.1rem;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+      justify-items: center;
+    }
+
+    .menu-item {
+      background-color: #8a5b46;
+      border-radius: 15px;
+      overflow: hidden;
+      width: 100%;
+      max-width: 320px;
+      transition: transform 0.4s, box-shadow 0.4s;
+    }
+
+    .menu-item:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    .menu-item img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .menu-item:hover img {
+      transform: scale(1.08);
+    }
+
+    .menu-overlay {
+      padding: 15px 20px;
+      text-align: center;
+    }
+
+    .menu-overlay h4 {
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .menu-overlay p {
+      color: #f0e6e2;
+      font-size: 0.95rem;
+      margin-bottom: 15px;
+    }
+
+    .add-btn {
+      background-color: #ffb84c;
+      color: #3b0a02;
+      border: none;
+      border-radius: 25px;
+      padding: 10px 20px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .add-btn:hover {
+      background-color: #ff9900;
+    }
+
+    .cart-section {
+      margin-top: 40px;
+      background-color: #5a3a2b;
+      padding: 20px;
+      border-radius: 12px;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+      text-align: left;
+    }
+
+    .cart-section h2 {
+      text-align: center;
+      color: #ffb84c;
+    }
+
+    .cart-items {
+      margin-top: 10px;
+    }
+
+    .cart-items li {
+      list-style: none;
+      margin-bottom: 10px;
+      padding: 8px 12px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 8px;
+    }
+
+    /* Social icons section */
+
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background-color: #4b1c1b;
+      color: #d9c6ba;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 900px) {
+      .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .menu-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="https://cdn.pixabay.com/photo/2022/03/09/05/05/coffee-7057030_1280.png" alt="Coffee Logo" />
+      <h1>Cozy<span>Corner</span></h1>
+    </div>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="testimonials.html">Testimonials</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Menu Section -->
+  <main>
+    <h1 class="page-title">Our Menu</h1>
+    <div class="underline"></div>
+
+    <section class="menu-grid">
+      <article class="menu-item">
+        <img src="https://t3.ftcdn.net/jpg/09/96/23/62/360_F_996236238_hstGU5o6KsRwuwHsh958M2OFDuuT6amX.jpg" alt="Latte">
+        <div class="menu-overlay">
+          <h4>Classic Latte</h4>
+          <p>Espresso, steamed milk — ₹180</p>
+          <button class="add-btn" onclick="addToCart('Classic Latte - ₹180')">Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="menu-item">
+        <img src="https://t3.ftcdn.net/jpg/03/16/01/48/360_F_316014817_EC1KN7mAD86ALYhhwGUUeSsQoJIVMtfQ.jpg" alt="Cappuccino">
+        <div class="menu-overlay">
+          <h4>Ice-Coffee</h4>
+          <p>Rich Creamy Coffee — ₹170</p>
+          <button class="add-btn" onclick="addToCart('Iced Coffee - ₹170')">Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="menu-item">
+        <img src="https://images.unsplash.com/photo-1625242662341-5e92c5101338?ixlib=rb-4.1.0&fm=jpg&q=60&w=3000" alt="Cold Brew">
+        <div class="menu-overlay">
+          <h4>Cold Coffee with Icecream</h4>
+          <p>Smooth, soft & cold ₹200</p>
+          <button class="add-btn" onclick="addToCart('Cold Coffee - ₹200')">Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="menu-item">
+        <img src="https://www.pakistantoday.com.pk/wp-content/uploads/2025/05/Coffee.jpg" alt="Black Coffee">
+        <div class="menu-overlay">
+          <h4>Black Hot Coffee</h4>
+          <p>Black Hot Coffee — ₹120</p>
+          <button class="add-btn" onclick="addToCart('Black Coffee - ₹120')">Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="menu-item">
+        <img src="https://media.istockphoto.com/id/2168005130/photo/heart-shaped-latte-art-in-a-white-cup-with-coffee-beans-isolated-on-wooden-table-side-view-of.jpg?s=612x612&w=0&k=20&c=hQmWzRmUpVsrEVD97Dwy7jxk6FmRJhKbA2VNh_D5V9s=" alt="Hot Milk Coffee">
+        <div class="menu-overlay">
+          <h4>Hot Milk Coffee</h4>
+          <p>Hot Milky Coffee — ₹150</p>
+          <button class="add-btn" onclick="addToCart('Smooth Hot Coffee - ₹150')">Add to Cart</button>
+        </div>
+      </article>
+
+      <article class="menu-item">
+        <img src="https://orders.popskitchen.in/storage/2024/09/image-22.png" alt="Cappuccino Coffee">
+        <div class="menu-overlay">
+          <h4>Cappuccino Coffee</h4>
+          <p>Cappuccino Coffee — ₹460</p>
+          <button class="add-btn" onclick="addToCart('Cappuccino Coffee - ₹460')">Add to Cart</button>
+        </div>
+      </article>
+    </section>
+
+    <div class="cart-section" id="cart">
+      <h2>Your Cart</h2>
+      <ul class="cart-items" id="cart-items"></ul>
+    </div>
+
+    <!-- Social Icons -->
+   
+
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> Cozy Corner Coffee | All Rights Reserved
+  </footer>
+
+    <script>
+    // Cart logic (keeps things simple - stores in memory)
+    const cartItemsEl = document.getElementById('cart-items');
+    const cartTotalEl = document.getElementById('cart-total');
+    let cart = [];
+    let total = 0;
+
+    function addToCart(name, price) {
+      cart.push({ name, price });
+      total += price;
+      renderCart();
+      alert(name + " — ₹" + price + " has been added to your cart!");
+    }
+
+    function renderCart() {
+      cartItemsEl.innerHTML = '';
+      cart.forEach((item, idx) => {
+        const li = document.createElement('li');
+        li.style.marginBottom = '10px';
+        li.style.padding = '8px 12px';
+        li.style.background = 'rgba(255,255,255,0.06)';
+        li.style.borderRadius = '8px';
+        li.style.color = '#fff';
+        li.textContent = item.name + ' — ₹' + item.price;
+
+        // remove button
+        const removeBtn = document.createElement('button');
+        removeBtn.textContent = 'Remove';
+        removeBtn.style.marginLeft = '12px';
+        removeBtn.style.padding = '6px 10px';
+        removeBtn.style.borderRadius = '6px';
+        removeBtn.style.border = 'none';
+        removeBtn.style.cursor = 'pointer';
+        removeBtn.style.fontWeight = '700';
+        removeBtn.style.background = '#ffb84c';
+        removeBtn.onclick = () => {
+          total -= item.price;
+          cart.splice(idx, 1);
+          renderCart();
+        };
+
+        li.appendChild(removeBtn);
+        cartItemsEl.appendChild(li);
+      });
+
+      cartTotalEl.textContent = total;
+      if (cart.length === 0) {
+        cartItemsEl.innerHTML = '<li style="color:#fff; opacity:0.9;">Your cart is empty.</li>';
+      }
+    }
+
+    function checkout() {
+      if (cart.length === 0) {
+        alert('Your cart is empty!');
+        return;
+      }
+      // simple demo checkout
+      alert('Thanks for your order! Total: ₹' + total);
+      cart = [];
+      total = 0;
+      renderCart();
+    }
+
+    // initial render
+    renderCart();
+  </script>
+
+</body>
+</html>

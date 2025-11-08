@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Coffee Website</title>
+
+  <style>
+    /* ===== Body Background ===== */
+    body {
+      background: url("https://img.freepik.com/premium-photo/top-view-cup-coffee-coffee-beans-sack-dark-background-generative-ai_221128-5755.jpg")
+        no-repeat center center/cover;
+      font-family: "Poppins", sans-serif;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ===== Hero Section ===== */
+    .hero {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      padding-right: 80px;
+      position: relative;
+    }
+
+    /* ===== Navigation placed above hero text ===== */
+    nav {
+      position: absolute;
+      top: 40px;
+      right: 80px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 30px;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: color 0.3s;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: #ffb84c;
+    }
+
+    /* ===== Hero Content ===== */
+    .hero-content {
+      max-width: 500px;
+      text-align: left;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 40px;
+      border-radius: 12px;
+    }
+
+    .highlight {
+      color: #ffb84c;
+      font-family: "Pacifico", cursive;
+      font-size: 1.6rem;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin: 10px 0;
+      font-weight: 700;
+    }
+
+    .hero p {
+      color: #ddd;
+      margin-bottom: 25px;
+      line-height: 1.6;
+    }
+
+    /* ===== Buttons ===== */
+    .buttons {
+      display: flex;
+      gap: 15px;
+    }
+
+    .btn {
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 25px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn-primary {
+      background-color: #ffb84c;
+      color: #3b0a02;
+    }
+
+    .btn-primary:hover {
+      background-color: #ff9900;
+    }
+
+    .btn-secondary {
+      border: 2px solid #ffb84c;
+      color: #ffb84c;
+    }
+
+    .btn-secondary:hover {
+      background-color: #ffb84c;
+      color: #3b0a02;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #c7c7c7;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 900px) {
+      nav {
+        position: static;
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      .hero {
+        justify-content: center;
+        padding: 40px;
+      }
+
+      .hero-content {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Hero Section -->
+  <section class="hero">
+    <!-- Navigation on the right side above info -->
+    <nav>
+      <a href="home.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="testimonials.html">Testimonials</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Info block -->
+    <div class="hero-content">
+      <h3 class="highlight">Best Coffee</h3>
+      <h1>Make your day great with our special coffee!</h1>
+      <p>
+        Welcome to our coffee paradise where every bean tells a story and every
+        cup sparks joy.
+      </p>
+      <div class="buttons">
+        <a href="menu.html" class="btn btn-primary">Order Now</a>
+        <a href="contact.html" class="btn btn-secondary">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Cozy Corner Coffee</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

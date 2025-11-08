@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Coffee Website</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: white;
+      color: #4a2a0a;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      background-color: #4b1c1b; /* Updated background */
+      position: relative;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo img {
+      width: 65px;
+      height: 65px;
+    }
+
+    .logo h1 {
+      font-size: 1.8rem;
+      color: white;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .logo h1 span {
+      color: #ffb84c;
+    }
+
+    nav {
+      position: absolute;
+      top: 50%;
+      right: 60px;
+      transform: translateY(-50%);
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 30px;
+      font-weight: 700;
+      font-size: 1rem;
+      transition: color 0.3s;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: #ffb84c;
+    }
+
+    /* About section */
+    .about-section {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 60px;
+    }
+
+    .about-container {
+      display: flex;
+      background-color: #f5f1eb;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+      max-width: 1000px;
+      overflow: hidden;
+    }
+
+    .about-text {
+      flex: 1;
+      padding: 50px;
+      color: #3b1f0d;
+    }
+
+    .about-text h1 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+      color: #2e1505;
+    }
+
+    .about-text p {
+      line-height: 1.7;
+      margin-bottom: 15px;
+      font-size: 1.05rem;
+    }
+
+    .about-text .highlight {
+      color: #a85b3a;
+      font-weight: 700;
+    }
+
+    .about-image {
+      flex: 1;
+      background: url("https://puresmileshanghai.com/wp-content/uploads/2024/10/medium-shot-happy-people-with-coffee.jpg") no-repeat center center/cover;
+      min-height: 500px;
+      position: relative;
+    }
+
+    /* Social icons */
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 15px 0;
+      background: white;
+    }
+
+    .social-icons a {
+      color: #873a3a;
+      text-decoration: none;
+      transition: transform 0.3s, color 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #ffb84c;
+      transform: translateY(-3px);
+    }
+
+    .social-icons svg {
+      width: 28px;
+      height: 28px;
+      fill: currentColor;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #4b1c1b; /* Updated background */
+      text-align: center;
+      color: #c7c7c7;
+      padding: 15px;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 900px) {
+      .about-container {
+        flex-direction: column;
+      }
+
+      .about-image {
+        height: 500px;
+      }
+
+      nav {
+        position: static;
+        text-align: center;
+        margin-top: 15px;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  
+  <header>
+    <div class="logo">
+      <img src="https://cdn.pixabay.com/photo/2022/03/09/05/05/coffee-7057030_1280.png" alt="Coffee Logo" />
+      <h1>Cozy<span>Corner</span></h1>
+    </div>
+
+    <nav>
+      <a href="home.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="testimonials.html">Testimonials</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section class="about-section">
+    <div class="about-container">
+      <div class="about-text">
+        <h1>About Our Coffee</h1>
+        <p>
+          Welcome to <span class="highlight">Cozy Corner Coffee</span>, where passion meets perfection in every cup.
+          Our mission is to bring people together over rich, aromatic blends that warm your heart and soul.
+        </p>
+        <p>
+          We believe coffee is more than a drink — it’s an experience. From sourcing the finest beans to handcrafting every brew,
+          we ensure quality and comfort in every sip.
+        </p>
+        <p>
+          Visit us and be part of our community of coffee lovers who share one common thing: a love for great taste.
+        </p>
+      </div>
+
+      <div class="about-image"></div>
+    </div>
+  </section>
+
+  <!-- Social Icons -->
+  <div class="social-icons">
+    <a href="https://twitter.com" target="_blank" aria-label="Twitter-X">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+<path d="M18.244 2H21.7l-7.52 8.574L22 22h-6.307l-4.938-6.279L5.2 22H1.74l8.04-9.173L2 2h6.43l4.474 5.882L18.243 2Zm-2.184 18h1.746L8.084 4h-1.9l9.876 16Z"/>
+      </svg>
+    </a>
+
+    <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <path d="M22 12a10 10 0 10-11.5 9.95v-7.05h-2.6V12h2.6V9.8c0-2.56 1.52-3.98 3.85-3.98 1.12 0 2.29.2 2.29.2v2.52h-1.29c-1.27 0-1.66.79-1.66 1.6V12h2.83l-.45 2.9h-2.38v7.05A10 10 0 0022 12z"/>
+      </svg>
+    </a>
+  </div>
+
+  <footer>
+    &copy; <span id="year"></span> Cozy Corner Coffee | All Rights Reserved
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

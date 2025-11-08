@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coffee Corner — Testimonials</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: white;
+      color: #fff;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 60px;
+      background-color: #4b1c1b;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo img {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+    }
+
+    .logo h1 {
+      color: white;
+      font-size: 1.6em;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .logo span {
+      color: #f7b731;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      font-size: 1em;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #f7b731;
+    }
+
+    /* Testimonials Section */
+    .testimonials {
+      text-align: center;
+      padding: 60px 0;
+    }
+
+    .testimonials h2 {
+      font-size: 2em;
+      font-weight: 700;
+      margin-bottom: 15px;
+      color: #8e5132;
+    }
+
+    /* Underline style */
+    .underline {
+      width: 80px;
+      height: 4px;
+      background-color: #f1b24a;
+      margin: 0 auto 40px;
+      border-radius: 3px;
+    }
+
+    .slider {
+      display: flex;
+      overflow: hidden;
+      justify-content: center;
+      position: relative;
+      width: 80%;
+      margin: 0 auto;
+    }
+
+    .slides {
+      display: flex;
+      transition: transform 0.5s ease;
+    }
+
+    .testimonial {
+      flex: 0 0 33.33%;
+      padding: 30px;
+      box-sizing: border-box;
+      text-align: center;
+    }
+
+    .testimonial img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 18px;
+      border: 4px solid #f7b731;
+      box-shadow: 0 0 12px rgba(247, 183, 49, 0.6);
+    }
+
+    .testimonial h3 {
+      font-size: 1.3em;
+      margin-bottom: 8px;
+      color: #975a31;
+      font-weight: 600;
+    }
+
+    .testimonial p {
+      font-size: 1.05em;
+      color: #975a31;
+      font-style: italic;
+    }
+
+    .arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background-color: rgba(255, 255, 255, 0.2);
+      border: none;
+      font-size: 2em;
+      cursor: pointer;
+      color: #975a31;
+      transition: 0.3s;
+      padding: 5px 10px;
+      border-radius: 50%;
+    }
+
+    .arrow:hover {
+      background-color: #f7b731;
+      color: #734e3d;
+    }
+
+    .prev {
+      left: 10px;
+    }
+
+    .next {
+      right: 10px;
+    }
+
+    /* Social icons (above footer) */
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 15px 0;
+      background-color: white;
+    }
+
+    .social-icons a {
+      color: #975a31;
+      text-decoration: none;
+      transition: transform 0.3s, color 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #f7b731;
+      transform: translateY(-3px);
+    }
+
+    .social-icons svg {
+      width: 30px;
+      height: 30px;
+      fill: currentColor;
+    }
+
+    /* Footer */
+    footer {
+      background-color: white;
+      color: #975a31;
+      text-align: center;
+      margin-top: 0;
+      border-radius: 6px 6px 0 0;
+    }
+
+    .footer-content {
+      background-color: white;
+      color: #975a31;
+      padding: 20px 10px;
+    }
+
+    .footer-content h3 {
+      margin: 0;
+      font-size: 1.2em;
+      margin-bottom: 8px;
+      color: #f7b731;
+    }
+
+    .footer-content p {
+      margin: 42px 0;
+      font-size: 0.9em;
+    }
+
+    .footer-bottom {
+      background-color: #4b1c1b;
+      padding: 30px;
+      color: #fff;
+      font-size: 0.8em;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="https://cdn.pixabay.com/photo/2022/03/09/05/05/coffee-7057030_1280.png" alt="Coffee Logo" />
+      <h1>Cozy<span>Corner</span></h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="testimonials.html" style="color: #f7b731;">Testimonials</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <h2>Customer <span>Testimonials</span></h2>
+    <div class="underline"></div>
+
+    <div class="slider">
+      <button class="arrow prev" onclick="moveSlide(-1)">&#10094;</button>
+      <div class="slides" id="slides">
+        <div class="testimonial">
+          <img src="https://randomuser.me/api/portraits/women/11.jpg" alt="Customer 1">
+          <h3>Emily Parker</h3>
+          <p>“The caramel latte was the best I’ve ever had! Cozy Corner is my new favorite spot.”</p>
+        </div>
+        <div class="testimonial">
+          <img src="https://randomuser.me/api/portraits/men/12.jpg" alt="Customer 2">
+          <h3>James Allen</h3>
+          <p>“Friendly staff, amazing aroma, and perfect ambience for reading a book.”</p>
+        </div>
+        <div class="testimonial">
+          <img src="https://randomuser.me/api/portraits/women/13.jpg" alt="Customer 3">
+          <h3>Rachel Green</h3>
+          <p>“Every cup feels freshly brewed with love! Highly recommend their cappuccino.”</p>
+        </div>
+        <div class="testimonial"> 
+          <img src="https://randomuser.me/api/portraits/women/15.jpg" alt="Customer 5">
+          <h3>Linda Carter</h3>
+          <p>“Their cold brew is unmatched — smooth and refreshing every time.”</p> 
+        </div> 
+        <div class="testimonial"> 
+          <img src="https://randomuser.me/api/portraits/men/16.jpg" alt="Customer 6">
+          <h3>Alex Brown</h3> 
+          <p>“A delightful spot! The pastries go perfectly with their espresso.”</p>
+        </div>
+        <div class="testimonial">
+          <img src="https://randomuser.me/api/portraits/women/17.jpg" alt="Customer 7">
+          <h3>Jessica Ray</h3> 
+          <p>“Best mocha I’ve ever tasted. Great balance of chocolate and coffee!”</p>
+        </div>
+      </div>
+      <button class="arrow next" onclick="moveSlide(1)">&#10095;</button>
+    </div>
+  </section>
+
+  <!-- Social Icons (Above Footer) -->
+  <div class="social-icons">
+    <a href="https://twitter.com" target="_blank" aria-label="Twitter (X)">
+      <!-- Updated Twitter X SVG -->
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <path d="M18.244 2H21.7l-7.52 8.574L22 22h-6.307l-4.938-6.279L5.2 22H1.74l8.04-9.173L2 2h6.43l4.474 5.882L18.243 2Zm-2.184 18h1.746L8.084 4h-1.9l9.876 16Z"/>
+      </svg>
+    </a>
+
+    <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <path d="M22 12a10 10 0 10-11.5 9.95v-7.05h-2.6V12h2.6V9.8c0-2.56 1.52-3.98 3.85-3.98 1.12 0 2.29.2 2.29.2v2.52h-1.29c-1.27 0-1.66.79-1.66 1.6V12h2.83l-.45 2.9h-2.38v7.05A10 10 0 0022 12z"/>
+      </svg>
+    </a>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <h3>Cozy Corner Coffee</h3>
+      <p>123 Brew Street, Coffee City, India</p>
+      <p>📞 +91 98765 43210 | ✉️ info@cozycorner.com</p>
+    </div>
+    <div class="footer-bottom">
+      © 2025 Cozy Corner Coffee. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    let index = 0;
+    const slides = document.getElementById("slides");
+    const total = slides.children.length;
+
+    function moveSlide(step) {
+      index = (index + step + total) % total;
+      slides.style.transform = `translateX(-${index * 33.33}%)`;
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — Cozy Corner Coffee</title>
+  <style>
+    /* --- Reset & Base --- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: white;
+      color: #333;
+    }
+
+    /* --- Header --- */
+    header {
+      background-color: #4b1c1b;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 15px 80px;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo img {
+      width: 50px;
+      height: 50px;
+    }
+
+    .logo h1 {
+      font-size: 24px;
+      color: #fff;
+      font-weight: 700;
+    }
+
+    .logo h1 span {
+      color: #f1b24a;
+    }
+
+    nav {
+      display: flex;
+      gap: 25px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: #f1b24a;
+    }
+
+    /* --- Gallery Section --- */
+    .gallery-section {
+      text-align: center;
+      padding: 60px 80px;
+    }
+
+    .gallery-section h2 {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    .underline {
+      width: 80px;
+      height: 4px;
+      background-color: #f1b24a;
+      margin: 0 auto 40px;
+      border-radius: 3px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .gallery-grid img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 10px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .gallery-grid img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    }
+
+      /* Social icons (above footer) */
+ .social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 0; /* remove extra vertical space */
+  margin-bottom: -29px; /* pulls icons slightly closer to footer */
+  background-color: white;
+}
+
+
+    .social-icons a {
+      color: #975a31;
+      text-decoration: none;
+      transition: transform 0.3s, color 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #f7b731;
+      transform: translateY(-3px);
+    }
+
+    .social-icons svg {
+      width: 30px;
+      height: 30px;
+      fill: currentColor;
+    }
+    /* --- Footer --- */
+    footer {
+      background-color: white;
+      color:#4b1c1b ;
+      text-align: center;
+      margin-top: 50px;
+    }
+
+   footer h3 {
+  color: #f1b24a;
+  margin-bottom: 8px; /* tighten spacing */
+  padding-top: 2px; /* reduced top padding */
+}
+
+   footer p {
+  font-size: 14px;
+  color: #4b1c1b;
+  margin-bottom: 10px; /* ↓ reduced from 60px to 10px */
+}
+
+
+    /* Last line only */
+    footer .footer-bottom {
+      background-color: #4b1c1b;
+      padding: 20px 0;
+      font-size: 13px;
+      color: #ddd;
+    }
+
+    @media (max-width: 900px) {
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+      }
+
+      nav {
+        flex-wrap: wrap;
+        gap: 15px;
+      }
+
+      .gallery-section {
+        padding: 70px 80px;
+      }
+
+      .gallery-grid {
+        grid-template-columns: 6fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="https://cdn.pixabay.com/photo/2022/03/09/05/05/coffee-7057030_1280.png" alt="Coffee Logo" />
+      <h1>Cozy<span>Corner</span></h1>
+    </div>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="testimonials.html">Testimonials</a>
+      <a href="gallery.html" class="active">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Gallery Section -->
+  <section class="gallery-section">
+    <h2>GALLERY</h2>
+    <div class="underline"></div>
+
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Coffee cup">
+      <img src="https://cdn.prod.website-files.com/59b85cfc56db830001760b29/67643a013545874ea8facbfe_wholesale-pastries-coffee-shop.jpg" alt="Breakfast plate">
+      <img src="https://www.shutterstock.com/image-photo/cappuccino-coffee-fresh-croissants-on-600nw-2453804891.jpg" alt="Juices">
+      <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468" alt="Coffee with breakfast">
+      <img src="https://img.freepik.com/premium-photo/chocolate-doughnuts-takeaway-coffee-dark-background_420001-1768.jpg?w=360" alt="Omelette">
+      <img src="https://images.unsplash.com/photo-1510626176961-4b57d4fbad03" alt="Croissant and coffee">
+    </div>
+  </section>
+
+  <div class="social-icons">
+    <a href="https://twitter.com" target="_blank" aria-label="Twitter (X)">
+      <!-- Updated Twitter X SVG -->
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <path d="M18.244 2H21.7l-7.52 8.574L22 22h-6.307l-4.938-6.279L5.2 22H1.74l8.04-9.173L2 2h6.43l4.474 5.882L18.243 2Zm-2.184 18h1.746L8.084 4h-1.9l9.876 16Z"/>
+      </svg>
+    </a>
+
+    <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <path d="M22 12a10 10 0 10-11.5 9.95v-7.05h-2.6V12h2.6V9.8c0-2.56 1.52-3.98 3.85-3.98 1.12 0 2.29.2 2.29.2v2.52h-1.29c-1.27 0-1.66.79-1.66 1.6V12h2.83l-.45 2.9h-2.38v7.05A10 10 0 0022 12z"/>
+      </svg>
+    </a>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <h3>Cozy Corner Coffee</h3>
+    <p>123 Brew Street, Coffee City, India</p>
+    <div class="footer-bottom">
+      © 2025 Cozy Corner Coffee. All rights reserved.
+    </div>
+  </footer>
+
+</body>
+</html>

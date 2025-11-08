@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Cozy Corner Coffee</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: white;
+      margin: 0;
+      padding: 0;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    /* HEADER */
+    .site-header {
+      background-color: #4b1c1b;
+      color: white;
+      padding: 15px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-container img {
+      height: 45px;
+      width: auto;
+    }
+
+    .logo {
+      font-size: 1.8em;
+      font-weight: bold;
+      text-decoration: none;
+      color: white;
+    }
+
+    .logo span {
+      color: #f7b731;
+    }
+
+    .nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .nav a:hover {
+      color: #f7b731;
+    }
+
+    /* MAIN CONTAINER */
+    .contact-page {
+      width: 90%;
+      max-width: 1300px;
+      max-height: 1000px;
+      margin: 60px auto;
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      padding: 40px 60px;
+    }
+
+    .page-title {
+      text-align: center;
+      font-size: 2.2em;
+      color: #734e3d;
+      font-weight: bold;
+      position: relative;
+    }
+
+    .page-title::after {
+      content: '';
+      display: block;
+      width: 90px;
+      height: 4px;
+      background-color: #f7b731;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .contact-card {
+      background-color: #fdf9f6;
+      border-radius: 10px;
+      padding: 25px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    .contact-card h3 {
+      color: #734e3d;
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 10px;
+      font-weight: 500;
+      color: #734e3d;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1em;
+      font-family: inherit;
+    }
+
+    input:focus, textarea:focus {
+      border-color: #734e3d;
+      outline: none;
+      box-shadow: 0 0 5px rgba(115, 78, 61, 0.3);
+    }
+
+    .btn {
+      background-color: #734e3d;
+      color: white;
+      border: none;
+      padding: 10px 25px;
+      font-size: 1em;
+      font-weight: 600;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.2s;
+      display: inline-block;
+      margin-top: 10px;
+    }
+
+    .btn:hover {
+      background-color: #f7b731;
+      color: #734e3d;
+      transform: scale(1.05);
+    }
+
+    /* FOLLOW US SECTION */
+    .follow-us {
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    .follow-us h3 {
+      color: #734e3d;
+      margin-bottom: 15px;
+    }
+
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 15px 0;
+    }
+
+    .social-icons a {
+      text-decoration: none;
+      color: #734e3d;
+      background-color: #f7b731;
+      padding: 12px;
+      border-radius: 50%;
+      font-size: 20px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: 0.3s;
+    }
+
+    .social-icons a:hover {
+      background-color: #734e3d;
+      color: white;
+      transform: scale(1.1);
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: #4b1c1b;
+      color: white;
+      padding: 25px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: auto;
+      font-size: 15px;
+    }
+
+    .footer-center a {
+      color: white;
+      font-size: 20px;
+      margin: 0 12px;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .footer-center a:hover {
+      color: #f7b731;
+    }
+
+    .footer-right a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+      transition: color 0.3s;
+    }
+
+    .footer-right a:hover {
+      color: #f7b731;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="logo-container">
+      <img src="https://cdn.pixabay.com/photo/2022/03/09/05/05/coffee-7057030_1280.png" alt="Coffee Logo">
+      <a href="home.html" class="logo">Cozy<span>Corner</span></a>
+    </div>
+    <nav class="nav">
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="menu.html">Menu</a>
+      <a href="testimonials.html">Testimonials</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="container contact-page">
+    <h1 class="page-title">Contact Us</h1>
+
+    <div class="contact-grid">
+      <div class="contact-card">
+        <h3>Visit Us</h3>
+        <p>123 Brew Lane, Coffee Town</p>
+        <p>Open daily: 7:00 AM — 9:00 PM</p>
+      </div>
+
+      <div class="contact-card">
+        <h3>Get in Touch</h3>
+        <form id="contactForm">
+          <label>Name
+            <input type="text" name="name" required>
+          </label>
+          <label>Email
+            <input type="email" name="email" required>
+          </label>
+          <label>Message
+            <textarea name="message" rows="4" required></textarea>
+          </label>
+          <button class="btn" type="submit">Send</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- FOLLOW US SECTION -->
+   
+    </div>
+  </main>
+
+   <!-- FOOTER -->
+  <footer>
+    <div class="footer-left">© 2025 Coffee Shop</div>
+
+    <div class="footer-center">
+      <a href="https://twitter.com" target="_blank" aria-label="Twitter (X)">
+        <!-- Twitter X SVG -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="white" viewBox="0 0 24 24">
+          <path d="M18.244 2H21.7l-7.52 8.574L22 22h-6.307l-4.938-6.279L5.2 22H1.74l8.04-9.173L2 2h6.43l4.474 5.882L18.243 2Zm-2.184 18h1.746L8.084 4h-1.9l9.876 16Z"/>
+        </svg>
+      </a>
+
+      <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+        <!-- Facebook SVG -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="white" viewBox="0 0 24 24">
+          <path d="M22.676 0H1.324C.593 0 0 .593 0 1.324v21.352C0 23.407.593 24 1.324 24h11.495v-9.294H9.691v-3.622h3.128V8.413c0-3.1 1.894-4.788 4.659-4.788 1.324 0 2.462.099 2.794.143v3.24l-1.918.001c-1.504 0-1.796.715-1.796 1.763v2.314h3.587l-.467 3.622h-3.12V24h6.117C23.407 24 24 23.407 24 22.676V1.324C24 .593 23.407 0 22.676 0z"/>
+        </svg>
+      </a>
+    </div>
+
+    <div class="footer-right">
+      <a href="#">Privacy Policy</a> •
+      <a href="#">Refund Policy</a>
+    </div>
+  </footer>
+
+
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>
